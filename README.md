@@ -30,6 +30,7 @@ It also incorporates a CRT screen look and a quick screen-transition effect that
 <img width="1359" height="737" alt="image" src="https://github.com/user-attachments/assets/1fa02352-8097-45e6-a375-4bafbdeb0f57" />
 
 <img width="640" height="360" alt="Note Change" src="https://github.com/user-attachments/assets/2c48d464-e55d-4799-9403-d26f88a3f495" /> 
+
 # FEATURES
 
 ## HEADER
@@ -38,6 +39,7 @@ It also incorporates a CRT screen look and a quick screen-transition effect that
 - Header 1 has a glitch effect when selected.
 
 <img width="544" height="338" alt="image" src="https://github.com/user-attachments/assets/275a137d-2ec6-4aba-8ab2-9e0bd9fb887f" />
+<img width="640" height="360" alt="Header effect" src="https://github.com/user-attachments/assets/b81764ca-7804-4329-b1ea-eec87ad699c5" />
 
 
 ## CALLOUTS AND CODE BLOCKS
