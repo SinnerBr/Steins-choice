@@ -1,5 +1,5 @@
 # STEINS-THEME
-<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/b12a021b-fa4a-4a40-bb6a-6091725dc28e" />
+<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/b12a021b-fa4a-4a40-bb6a-6091725dc28e" alt="BMC qr code" width="200" height="200" />
 
 The Steins theme is a theme for Obsidian inspired by the divergence meter from *Steins;Gate*.
 
