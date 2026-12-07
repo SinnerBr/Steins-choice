@@ -1,4 +1,5 @@
 # STEINS-THEME
+<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/b12a021b-fa4a-4a40-bb6a-6091725dc28e" />
 
 The Steins theme is a theme for Obsidian inspired by the divergence meter from *Steins;Gate*.
 
