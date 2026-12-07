@@ -1,3 +1,4 @@
+<img width="640" height="360" alt="Note Change" src="https://github.com/user-attachments/assets/2c48d464-e55d-4799-9403-d26f88a3f495" />
 # STEINS-THEME
 <img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/b12a021b-fa4a-4a40-bb6a-6091725dc28e" alt="BMC qr code" width="200" height="200" />
 
