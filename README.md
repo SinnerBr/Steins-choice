@@ -20,6 +20,7 @@ And rather than speaking negatively about the tool or the person who used it, tr
 ---
 
 # PRESENTATION
+To install, go to the .obsidian folder in your vault, open the "themes" folder, and paste the "steins" folder there.
 
 The Steins theme includes both light and dark modes; they are similar in design, differing only in their color schemes:
 
