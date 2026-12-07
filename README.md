@@ -29,9 +29,7 @@ The Steins theme includes both light and dark modes; they are similar in design,
 It also incorporates a CRT screen look and a quick screen-transition effect that mimics a "glitch." While the effect is brief, it triggers every time you switch notes, which could potentially impact performance.
 <img width="1359" height="737" alt="image" src="https://github.com/user-attachments/assets/1fa02352-8097-45e6-a375-4bafbdeb0f57" />
 
-<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/9aa71a3e-2ddb-4736-85e1-df6b30655032" />
-
-
+https://github.com/SinnerBr/Steins-choice/blob/main/Note%20Change.GIF?raw=true
 # FEATURES
 
 ## HEADER
