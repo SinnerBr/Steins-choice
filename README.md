@@ -1,4 +1,3 @@
-<img width="640" height="360" alt="Note Change" src="https://github.com/user-attachments/assets/2c48d464-e55d-4799-9403-d26f88a3f495" />
 # STEINS-THEME
 <img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/b12a021b-fa4a-4a40-bb6a-6091725dc28e" alt="BMC qr code" width="200" height="200" />
 
@@ -30,7 +29,7 @@ The Steins theme includes both light and dark modes; they are similar in design,
 It also incorporates a CRT screen look and a quick screen-transition effect that mimics a "glitch." While the effect is brief, it triggers every time you switch notes, which could potentially impact performance.
 <img width="1359" height="737" alt="image" src="https://github.com/user-attachments/assets/1fa02352-8097-45e6-a375-4bafbdeb0f57" />
 
-https://github.com/SinnerBr/Steins-choice/blob/main/Note%20Change.GIF?raw=true
+<img width="640" height="360" alt="Note Change" src="https://github.com/user-attachments/assets/2c48d464-e55d-4799-9403-d26f88a3f495" />
 # FEATURES
 
 ## HEADER
